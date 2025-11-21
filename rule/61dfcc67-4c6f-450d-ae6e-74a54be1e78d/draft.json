@@ -3,20 +3,20 @@
  "category": "decisionTable",
  "data": {
   "createdAt": "2025-11-21T11:32:17.205Z",
-  "updatedAt": "2025-11-21T11:34:07.115243Z",
+  "updatedAt": "2025-11-21T11:45:22.500659Z",
   "isDeleted": false,
-  "testedAt": "2025-11-21T11:34:02.224Z",
-  "publishedAt": "2025-11-21T11:34:07.089Z",
+  "testedAt": "2025-11-21T11:45:18.001Z",
+  "publishedAt": "2025-11-21T11:45:22.476Z",
   "entityId": "61dfcc67-4c6f-450d-ae6e-74a54be1e78d",
   "name": "Test1",
-  "commitId": "commit-afa6d581-ebd0-4617-92f3-d48b45e52155",
+  "commitId": "commit-e94bf897-10c1-4fa1-82ae-502edaaa775a",
   "status": "published",
   "lastVersion": "draft",
   "isLive": true,
   "commitInfo": {
-   "title": "Created at 2025-11-21 11:32:17",
-   "description": "v1",
-   "timeStamp": "2025-11-21T11:34:07.088Z"
+   "title": "Forked from 0.20",
+   "description": "v3",
+   "timeStamp": "2025-11-21T11:45:22.475Z"
   },
   "customInput": {
    "name": {
@@ -30,6 +30,11 @@
   "decisionTable": {
    "rows": {
     "rule_01": {
+     "nextId": "g_Z5k9NX",
+     "isEnabled": true
+    },
+    "g_Z5k9NX": {
+     "prevId": "rule_01",
      "isEnabled": true
     }
    },
@@ -51,6 +56,25 @@
   },
   "conditions": {
    "nodes": {
+    "c_9Mu1bD": {
+     "name": "Any",
+     "operator": "any",
+     "dataType": "string",
+     "nodeType": "condition",
+     "parent": "g_Z5k9NX",
+     "leftNode": [
+      "rule_03"
+     ],
+     "siblingIndex": 1
+    },
+    "g_Z5k9NX": {
+     "operator": "and",
+     "nodeType": "group",
+     "children": [
+      "c_9Mu1bD"
+     ],
+     "siblingIndex": 1
+    },
     "rhs_i2lXlH": {
      "sourceType": "dataSet",
      "dataType": "string",
@@ -93,7 +117,7 @@
   "firstCustomInput": "name",
   "description": "",
   "policy": "first",
-  "version": "0.10",
+  "version": "0.30",
   "type": "decisionTable",
   "dataSetId": "8dbaf3d5-4efb-4843-838d-8fe1fac0bce9",
   "settings": {
@@ -108,7 +132,7 @@
     "Enabled": false,
     "Duration": {
      "Value": 0,
-     "Unit": ""
+     "Unit": "d"
     },
     "CacheKeys": ""
    },
